@@ -3,28 +3,22 @@ import { useRef } from "react";
 
 const timeline = [
   {
-    role: "Senior Full Stack Developer",
-    company: "TechCorp Solutions",
-    date: "2023 — Present",
+    role: "Full Stack Developer",
+    company: "Freelance",
+    date: "2025 — Present",
     description: "Leading development of enterprise SaaS products with React, Node.js, and cloud infrastructure.",
   },
   {
+    role: "UI/UX Designer",
+    company: "Freelance",
+    date: "2024 — 2025",
+    description: "Create a ui/ux design for a mobile app and web app",
+  },
+  {
     role: "Flutter Developer",
-    company: "MobileFirst Agency",
-    date: "2021 — 2023",
+    company: "Freelance",
+    date: "2023 — 2024",
     description: "Built cross-platform mobile and desktop applications for clients across fintech and healthtech.",
-  },
-  {
-    role: "Frontend Developer",
-    company: "Creative Studio",
-    date: "2020 — 2021",
-    description: "Developed pixel-perfect responsive web applications with React and TypeScript.",
-  },
-  {
-    role: "Freelance Developer",
-    company: "Self-Employed",
-    date: "2018 — 2020",
-    description: "Delivered web and mobile projects for startups and small businesses worldwide.",
   },
 ];
 
@@ -62,9 +56,8 @@ const Experience = () => {
               initial={{ opacity: 0, x: i % 2 === 0 ? -40 : 40 }}
               animate={inView ? { opacity: 1, x: 0 } : {}}
               transition={{ duration: 0.6, delay: 0.4 + i * 0.2 }}
-              className={`relative flex items-start mb-12 last:mb-0 ${
-                i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
-              }`}
+              className={`relative flex items-start mb-12 last:mb-0 ${i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
+                }`}
             >
               {/* Dot */}
               <div className="absolute left-4 md:left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-primary neon-glow-green z-10 mt-2" />

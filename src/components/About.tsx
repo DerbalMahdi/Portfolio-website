@@ -34,7 +34,7 @@ const About = () => {
               </p>
               <p className="pl-4 text-muted-foreground">
                 <span className="text-foreground">name</span>:{" "}
-                <span className="text-primary">"Your Name"</span>,
+                <span className="text-primary">"DERBAL MEHDI"</span>,
               </p>
               <p className="pl-4 text-muted-foreground">
                 <span className="text-foreground">role</span>:{" "}

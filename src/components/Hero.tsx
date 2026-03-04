@@ -100,7 +100,7 @@ const Hero = () => {
             data-hover
             className="group px-8 py-4 border border-border text-foreground font-mono font-semibold text-sm rounded-lg transition-all duration-300 hover:border-primary/50 hover:text-primary hover:scale-105"
           >
-            Download CV
+            Contact Me
           </a>
         </motion.div>
       </div>

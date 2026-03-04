@@ -63,7 +63,7 @@ const ProjectDetailModal = ({ project, onClose }: ProjectDetailModalProps) => {
                     {images.length > 0 ? (
                         <div className="relative">
                             {/* Main image */}
-                            <div className="relative overflow-hidden rounded-t-2xl bg-muted" style={{ aspectRatio: "16/7" }}>
+                            <div className="relative overflow-hidden rounded-t-2xl bg-muted" style={{ aspectRatio: "16/9" }}>
                                 <AnimatePresence mode="wait">
                                     <motion.img
                                         key={activeImg}
@@ -73,7 +73,7 @@ const ProjectDetailModal = ({ project, onClose }: ProjectDetailModalProps) => {
                                         animate={{ opacity: 1 }}
                                         exit={{ opacity: 0 }}
                                         transition={{ duration: 0.25 }}
-                                        className="w-full h-full object-cover"
+                                        className="w-full h-full object-contain bg-black/40"
                                     />
                                 </AnimatePresence>
 

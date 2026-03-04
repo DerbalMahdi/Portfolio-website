@@ -4,7 +4,7 @@ import { ExternalLink, Github, Images } from "lucide-react";
 import { getProjects, type Project } from "@/lib/store";
 import ProjectDetailModal from "@/components/ProjectDetailModal";
 
-const filters = ["All", "Web", "Mobile", "Windows", "Desktop", "Other"];
+const filters = ["All", "Web", "Mobile", "UI/UX", "Windows", "Other"];
 
 const Projects = () => {
   const ref = useRef(null);

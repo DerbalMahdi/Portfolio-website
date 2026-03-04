@@ -4,7 +4,7 @@ import {
 } from "@/lib/store";
 import { Plus, Pencil, Trash2, X, Check, ExternalLink, Github, ImagePlus, ImageOff } from "lucide-react";
 
-const CATEGORIES = ["Web", "Mobile", "Windows", "Desktop", "Other"];
+const CATEGORIES = ["Web", "Mobile", "UI/UX", "Windows", "Other"];
 const emptyForm = { title: "", description: "", tech: "", category: "Web", githubUrl: "", liveUrl: "" };
 
 const ProjectsManager = () => {
